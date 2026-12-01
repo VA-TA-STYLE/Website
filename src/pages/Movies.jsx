@@ -61,24 +61,18 @@ const translations = {
 const upcomingMovies = [
   {
     id: 1,
-    title: { eng: "Odyssey", rus: "Одиссея" },
-    img: Odyssey,
-    releaseDate: "2026-11-17T00:00:00",
-  },
-  {
-    id: 2,
     title: { eng: "Dune: Part Three", rus: "Дюна: Часть третья" },
     img: DuneThree,
     releaseDate: "2026-12-18T00:00:00",
   },
   {
-    id: 3,
+    id: 2,
     title: { eng: "Avengers: Doomsday", rus: "Мстители: Судный день" },
     img: AvengersDoomsday,
     releaseDate: "2026-12-18T00:00:00",
   },
   {
-    id: 4,
+    id: 3,
     title: {
       eng: "Hunt for Gollum",
       rus: "Охота на Голлума",
